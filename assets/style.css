@@ -120,3 +120,9 @@ footer.site a:hover { color: var(--ink); }
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+/* promo film */
+.film-sec { padding: 0 0 24px; }
+.film { border-radius: 18px; overflow: hidden; background: #131416; box-shadow: 0 30px 80px -40px rgba(29,31,34,.45), 0 0 0 1px rgba(29,31,34,.08); }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+@media (max-width: 700px) { .film video { aspect-ratio: 9 / 16; } }
